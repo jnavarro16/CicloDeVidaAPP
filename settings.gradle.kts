@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MiPrimeraAPP"
+rootProject.name = "CicloDeVidaAPP"
 include(":app")

@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">MiPrimeraAPP</string>
+    <string name="app_name">CicloDeVidaAPP</string>
+    <string name="title_activity_segunda">SegundaActivity</string>
 </resources>
